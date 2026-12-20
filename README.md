@@ -7,7 +7,7 @@ Use Python 3.12 (recommended). Open Terminal in the repository folder.
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+python -m pip install --only-binary=:all: -r requirements.txt
 export GOOGLE_API_KEY='YOUR_KEY_HERE'
 python app.py
 ```
