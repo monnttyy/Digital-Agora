@@ -4,8 +4,9 @@ CSCI250 | Monty Tostado
 ## Run locally (macOS/Linux)
 Use Python 3.12 (recommended). Open Terminal in the repository folder.
 ```sh
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
+python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 export GOOGLE_API_KEY='YOUR_KEY_HERE'
 python app.py
